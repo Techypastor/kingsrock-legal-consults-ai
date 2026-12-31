@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Kingsrock Legal Consults AI — Nigerian Legal, CAC &amp; Lawyer Platforms</title>
+<meta name="description" content="Kingsrock Legal Consults AI: 14 virtual counsel desks, 11 CAC services with checklists, and 45 Nigeria lawyer platform assistants including NBA, courts, tax, federal and Rivers State platforms.">
+<style>
+:root{--bg:#f4f6fa;--surface:#fff;--surface2:#eef2f8;--ink:#14213d;--muted:#5a6a86;--line:#d8e0ee;--navy:#0f2040;--navy2:#1b3560;--gold:#b8912a;--goldbg:#fdf6e0;--accent:#1b4f9c;--ok:#14713c;--warn:#9a5b00;--radius:14px}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--surface:#131e33;--surface2:#1a2947;--ink:#e8eef9;--muted:#a7b6d2;--line:#2a3c5f;--navy:#0a1730;--navy2:#16294d;--gold:#d9b44a;--goldbg:#2a2410;--accent:#7fb0f2;--ok:#5fd08c;--warn:#f0b95c}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 64px}
+.banner{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-bottom:4px solid var(--gold);padding:18px 16px}
+.banner-in{max-width:1120px;margin:0 auto}
+.banner p{margin:0 0 6px;font-size:.92rem;color:#d7e2f5}
+.banner .site{font-weight:700;color:#fff;word-break:break-all}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+button,.btn{min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button.primary,.btn.primary{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.banner .btn{background:transparent;color:#fff;border-color:#8fa8cf}
+.banner .btn.primary{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+.hero{padding:34px 0 8px}
+.hero h1{font-size:clamp(1.9rem,5vw,3rem)}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{color:var(--muted);max-width:760px;font-size:1.05rem}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;min-width:130px;flex:1}
+.stat b{display:block;font-size:1.5rem;font-family:Georgia,serif}
+.stat span{color:var(--muted);font-size:.85rem}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+nav.toc a{min-height:40px;display:inline-flex;align-items:center;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);text-decoration:none;font-weight:600;font-size:.92rem}
+section{margin-top:40px}
+.sec-head{border-bottom:3px solid var(--gold);padding-bottom:8px;margin-bottom:6px}
+.sec-head h2{font-size:clamp(1.4rem,3.5vw,2rem)}
+.sec-sub{color:var(--muted);max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:16px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:1.12rem}
+.tag{align-self:flex-start;background:var(--goldbg);color:var(--warn);border:1px solid var(--gold);border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card ul{margin:4px 0;padding-left:20px;font-size:.92rem}
+.card li{margin:3px 0}
+details{border-top:1px dashed var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:700;min-height:36px;display:flex;align-items:center;color:var(--accent)}
+.url{word-break:break-all;background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:.86rem;font-family:ui-monospace,Menlo,Consolas,monospace}
+.card .btnrow{margin-top:auto}
+.card .btn,.card button{flex:1;min-height:44px;padding:9px 10px;font-size:.92rem}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.controls input[type=search]{flex:2;min-width:220px;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{min-height:40px;padding:8px 14px;border-radius:999px;font-size:.9rem}
+.chip[aria-pressed=true]{background:var(--navy2);color:#fff;border-color:var(--navy2)}
+.count{color:var(--muted);font-weight:600}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:22px;text-align:center;color:var(--muted)}
+form.intake{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:16px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
+label{display:block;font-weight:600;font-size:.92rem}
+label input,label select,label textarea{width:100%;margin-top:6px;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:400}
+label textarea{min-height:110px}
+.full{grid-column:1/-1}
+.note{background:var(--goldbg);border:1px solid var(--gold);border-radius:var(--radius);padding:16px 18px;margin-top:18px}
+.note p{margin:0}
+.routine{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:16px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--navy);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:92vw;text-align:center}
+.toast.show{opacity:1}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <div class="banner-in">
+    <p><strong>Open this site in your preferred browser</strong> for full link access. If links are blocked inside an app, copy the address and paste it into Chrome, Safari, Firefox or your preferred browser.</p>
+    <p class="site">https://techypastor.github.io/kingsrock-legal-consults-ai/</p>
+    <div class="btnrow">
+      <a class="btn primary" href="https://techypastor.github.io/kingsrock-legal-consults-ai/" target="_blank" rel="noopener">Open site externally ↗</a>
+      <button type="button" class="btn" data-copy="https://techypastor.github.io/kingsrock-legal-consults-ai/">Copy link</button>
+      <button type="button" class="btn" data-copy="techypastor.github.io/kingsrock-legal-consults-ai">Copy short address</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+<header class="hero">
+  <h1>Kingsrock Legal Consults <span>AI</span></h1>
+  <p class="lead">A Nigerian legal operations desk for founders, churches, mosques, NGOs, traders and law firms — 14 virtual counsel desks, 11 CAC registration &amp; compliance services with step-by-step checklists, and a directory of 45 official platforms Nigerian lawyers use for filing, affidavit, tax, research and firm growth, including Rivers State.</p>
+  <div class="stats">
+    <div class="stat"><b>14</b><span>Virtual counsel desks</span></div>
+    <div class="stat"><b>11</b><span>CAC services</span></div>
+    <div class="stat"><b>45</b><span>Lawyer platforms · 7 categories</span></div>
+    <div class="stat"><b>Rivers</b><span>State platforms included</span></div>
+  </div>
+  <nav class="toc" aria-label="Sections">
+    <a href="#counsel">Virtual Counsel</a><a href="#cac">CAC Services</a><a href="#platforms">Lawyer Platforms</a><a href="#playbook">Firm-Growth Playbook</a><a href="#intake">Start an Intake</a>
+  </nav>
+  <div class="note"><p><strong>How links work here:</strong> every platform shows its full official address. Tap <strong>Copy address</strong> first — that always works — then paste into your preferred browser. <strong>Open externally</strong> is the direct link where your browser allows it. Always confirm you are on the official domain before entering NIN, BVN, passwords or payment details.</p></div>
+</header>
+
+<section id="counsel">
+  <div class="sec-head"><h2>14 Virtual Counsel Desks</h2></div>
+  <p class="sec-sub">Pick the desk that matches your matter. Each desk lists what it handles, the first questions it will ask, what you walk away with, and the red flags that mean “escalate to a qualified Nigerian lawyer immediately.”</p>
+  <div class="grid" id="counselGrid"></div>
+</section>
+
+<section id="cac">
+  <div class="sec-head"><h2>11 CAC &amp; Registration Services</h2></div>
+  <p class="sec-sub">The exact services Kingsrock handles end-to-end. Open any service for the filing steps, the document checklist to prepare before you start, common pitfalls that cause queries or rejection, and the official portal.</p>
+  <div class="grid" id="serviceGrid"></div>
+</section>
+
+<section id="platforms">
+  <div class="sec-head"><h2>Nigeria Lawyer Platform Assistants</h2></div>
+  <p class="sec-sub">45 platforms in 7 categories: NBA official systems, courts &amp; affidavit, CAC/SCUML/IP, tax, federal support, legal research, and Rivers State. Each entry explains what it is, the key tasks, how to maximise it for business and grow your firm, and the pitfalls to avoid.</p>
+  <div class="controls">
+    <input type="search" id="platSearch" placeholder="Search platforms — e.g. affidavit, stamp, SCUML, Rivers tax…" aria-label="Search platforms">
+  </div>
+  <div class="chips" id="catChips" role="group" aria-label="Filter by category"></div>
+  <p class="count" id="platCount" aria-live="polite"></p>
+  <div class="grid" id="platGrid"></div>
+  <div class="empty" id="platEmpty" hidden>No platform matches that search. Clear the search or pick “All categories”.</div>
+</section>
+
+<section id="playbook">
+  <div class="sec-head"><h2>Firm-Growth Playbook</h2></div>
+  <p class="sec-sub">Bundle the platforms into sellable service packages, then run the compliance routine so no filing, fee or deadline is ever missed.</p>
+  <div class="grid" id="bundleGrid"></div>
+  <h3 style="margin-top:28px;font-size:1.3rem">Compliance routine</h3>
+  <div class="routine" id="routineGrid"></div>
+</section>
+
+<section id="intake">
+  <div class="sec-head"><h2>Start an Intake</h2></div>
+  <p class="sec-sub">Fill this in, then copy or download your intake brief and send it to Kingsrock Legal Consults through your usual channel. Nothing is submitted from this page — your details stay on your device until you send them.</p>
+  <form class="intake" id="intakeForm">
+    <div class="fgrid">
+      <label>Full name<input name="name" autocomplete="name" placeholder="e.g. Adaeze Okafor"></label>
+      <label>Phone / WhatsApp<input name="phone" autocomplete="tel" placeholder="e.g. 0803 000 0000"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+      <label>State / City<input name="location" placeholder="e.g. Port Harcourt, Rivers State"></label>
+      <label>Service or counsel desk<select name="service" id="serviceSelect"></select></label>
+      <label>Urgency<select name="urgency"><option>Normal — within 2 weeks</option><option>Soon — within 7 days</option><option>Urgent — 48 hours</option><option>Emergency — court / arrest / deadline today</option></select></label>
+      <label class="full">Describe your matter<textarea name="matter" placeholder="What happened, what you want to achieve, any deadlines, and documents you already have…"></textarea></label>
+      <label class="full">Documents you can provide<input name="docs" placeholder="e.g. NIN, CAC certificate, land survey, contract, court papers"></label>
+    </div>
+    <div class="btnrow">
+      <button type="button" class="primary" id="copyBrief">Copy intake brief</button>
+      <button type="button" id="downloadBrief">Download brief (.txt)</button>
+    </div>
+    <p class="count" id="briefStatus" aria-live="polite"></p>
+  </form>
+</section>
+
+<footer>
+  <p><strong>Disclaimer:</strong> Kingsrock Legal Consults AI provides general legal information and document-preparation guidance for Nigeria. It is not a substitute for advice from a qualified Nigerian lawyer enrolled with the Nigerian Bar Association, and no lawyer–client relationship is created by using this page. Laws, fees and portal procedures change — verify current requirements on the official portal shown for each service before filing or paying. For court deadlines, arrests, injunctions or matters already in litigation, engage a qualified Nigerian lawyer immediately.</p>
+  <p>Site address: https://techypastor.github.io/kingsrock-legal-consults-ai/ · Single self-contained page, ready for GitHub Pages.</p>
+</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var COUNSEL=[
+["Business & CAC Counsel","Company formation, CAC filings, directors/shareholders, annual returns, post-incorporation changes.","What will the business do? Who owns it and in what shares? Any foreign shareholder or regulated activity?","Correct entity choice, filing checklist, draft memorandum/articles review points.","Trading on a name you have not registered; regulated sectors (finance, health, education) needing licences first."],
+["Tax & NRS Counsel","Tax ID, Rev360 approval, PAYE/VAT/CIT basics, tax clearance, state vs federal tax split.","Do you have a Tax ID? Where do staff live/work? Are you VAT-registered or should you be?","Tax registration route, filing calendar, records to keep for audit.","Back-tax assessments, frozen accounts, or a tax audit notice — respond with counsel, never ignore."],
+["Church, Mosque & NGO Counsel","Incorporated Trustees, constitutions, trustee changes, annual returns, SCUML, donor/grant compliance.","Who are the trustees? Is there a constitution and a fixed place of worship/office? Any foreign funding?","Trustee structure, constitution checklist, compliance calendar.","Trustee disputes, property held in a founder's personal name, or operating a school/clinic without approval."],
+["IP & Trademark Counsel","Trademark search and filing to Letter of Acceptance, copyright, brand protection, domain/social handles.","What is the exact mark and logo? Which goods/services? Is anyone already using a similar name?","Availability opinion, correct trademark classes, filing roadmap.","Infringement letters, counterfeit goods, or a mark already registered by another party."],
+["Contracts Counsel","Drafting/review of agreements, MOUs, NDAs, service, supply, partnership and founder agreements.","Who are the parties? What is each side giving/getting? What happens if it goes wrong?","Clause-by-clause risk notes, negotiation points, signing checklist.","Signing under pressure, blank/undated pages, or contracts with government/foreign parties."],
+["Property & Land Counsel","Land purchase due diligence, C-of-O, deed of assignment, tenancy, perfection and consent.","Where is the land and what title exists? Survey plan? Any family/community dispute?","Title-search steps, document list, perfection cost/time outline.","Buying without search, 'omo-onile' issues, government acquisition notices, or forged documents."],
+["Family Counsel","Marriage, divorce, custody, maintenance, adoption and domestic matters — handled sensitively.","What outcome do you want? Are children involved? Is anyone unsafe right now?","Options explained plainly, documents to gather, court vs mediation route.","Violence or threats — safety first, then police/court protection orders with a lawyer."],
+["Criminal Counsel","Arrest, bail, police invitations, EFCC/ICPC matters, charge and defence preparation.","Where is the person held? What is the allegation? Has a statement been made?","Immediate steps, bail requirements, what not to sign or say.","Detention beyond constitutional limits, torture, or being asked to pay for release."],
+["Employment Counsel","Employment contracts, handbooks, discipline, termination, redundancy, workplace disputes.","Written contract or verbal? How long employed? Any query/warning letters?","Fair-process checklist, settlement vs litigation options.","Mass termination, union disputes, or unpaid salaries/pension remittances."],
+["Immigration Counsel","Visas, residence/work permits, expatriate quota, citizenship and passport issues.","Nationality and current status? Employer sponsor? Any overstay or refusal history?","Correct permit route, document checklist, timeline.","Deportation orders, detained travellers, or agents offering 'guaranteed' visas."],
+["Litigation & ADR Counsel","Court strategy, pre-action letters, mediation/arbitration, enforcement of judgments.","What documents prove your case? Any deadline or court date already fixed?","Case-strength assessment, forum choice, cost/time expectations.","Limitation periods expiring, injunctions, or service of court processes — act the same day."],
+["Debt & Consumer Counsel","Debt recovery, loan defaults, bank charges, consumer complaints, hire purchase.","Written agreement? How much is owed and since when? Any collateral or guarantor?","Demand-letter structure, negotiation plan, small-claims/court route.","Harassment by recovery agents, frozen accounts, or threats of arrest for civil debt."],
+["Human Rights Counsel","Fundamental rights enforcement, unlawful detention, police brutality, discrimination.","What happened, when, and who was involved? Any medical/photo/video evidence?","Rights engaged, forum and evidence checklist, urgent-relief options.","Ongoing detention or danger — file urgently; preserve evidence immediately."],
+["Wills & Probate Counsel","Wills, letters of administration, estate distribution, next-of-kin and beneficiary disputes.","Is there a will? What assets and where? Who are the dependants?","Estate inventory template, probate route, family-meeting agenda.","Contested estates, widows/children being disinherited, or assets being sold before probate."]];
+var SERVICES=[
+["SCUML Registration","EFCC Special Control Unit Against Money Laundering certificate for designated non-financial businesses (real estate, dealers, consultants, NGOs/churches where required) — needed to open/keep corporate bank accounts.","https://www.efcc.gov.ng/","Create account on the SCUML portal via EFCC; complete business profile; upload CAC documents and IDs; submit and track approval; download certificate for your bank.","CAC certificate & status report; memorandum/articles or constitution; directors'/trustees' valid IDs and BVN-linked details; business address proof; Tax ID.","Name/address mismatch with CAC records; using a personal email you may lose; assuming SCUML is one-off — keep details updated when directors change."],
+["Business Name Registration","Register a sole proprietorship or partnership name with CAC — the fastest route to a business bank account and invoices.","https://icrp.cac.gov.ng/","Search name availability on CAC public search; reserve the name on iCRP; complete proprietor/partner details; pay and submit; download certificate and status report.","Proprietor/partner NIN and valid ID; passport photograph; business address; nature of business; phone and email.","Registering a name too close to an existing company; regulated words (bank, university, insurance) without approval; wrong business activity code."],
+["Limited Liability Company (LLC)","Incorporate a private company limited by shares (RC) — separate legal personality, limited liability, ready for contracts, grants and investors.","https://icrp.cac.gov.ng/","Reserve name; prepare memorandum & articles; enter directors, shareholders and share capital; upload IDs/signatures; pay stamp duty and filing fees; download certificate, M&A and status report.","Directors'/shareholders' NIN & IDs; registered office address; shareholding split; company secretary details (where applicable); passport photos/signatures.","Share split decided verbally only; foreign director without proper details; share capital too low for your sector's licence."],
+["Incorporated Trustees — Church / Mosque / Foundation / NGO","Register a church, mosque, ministry, foundation, association or club as Incorporated Trustees (IT) so it can own property, open accounts and receive grants in its own name.","https://icrp.cac.gov.ng/","Reserve name; draft constitution with aims, trustee powers and dissolution clause; appoint trustees; publish required newspaper notice where applicable; file on iCRP with trustee IDs; respond to queries; download certificate.","Constitution; trustees' NIN/IDs and photos; registered address; aims & objectives; minutes appointing trustees; newspaper publication evidence where required.","Property bought in the founder's name before registration; constitution silent on trustee removal/death; too few trustees or trustees who cannot be reached for signatures."],
+["Company Limited by Guarantee","A non-profit company (LTD/GTE) for charities, foundations and professional bodies that need corporate structure without share capital — requires Attorney-General consent.","https://icrp.cac.gov.ng/","Reserve name; draft memorandum/articles with non-profit objects; obtain consent of the Attorney-General of the Federation; file on iCRP; complete registration and download documents.","Draft M&A; directors'/members' IDs; registered address; statement of guarantee amount; AGF consent application documents.","Skipping AGF consent planning (it takes time); objects that look commercial; distributing profits to members — prohibited."],
+["Trademark — up to Letter of Acceptance","Protect your brand name/logo at the Trademarks Registry (NIPO) through search, filing, examination and Letter of Acceptance.","https://www.iponigeria.com/","Conduct availability search; choose correct class(es) of goods/services; file application with clear mark representation; respond to examination queries; obtain Letter of Acceptance; then publication/registration stages follow.","Clear logo/name artwork; applicant ID/CAC documents; list of goods/services; priority documents if claiming foreign filing.","Filing in the wrong class; descriptive/generic names that get refused; launching nationwide before search results."],
+["NRS Tax ID & Rev360 Approval","Obtain your Tax Identification Number from the Nigeria Revenue Service and get approved/activated on Rev360 for filing and payments.","https://taxid.nrs.gov.ng/","Apply for Tax ID with CAC/individual details; verify NIN/CAC match; activate Rev360 profile; confirm approval status; test login and keep credentials safe.","CAC certificate/status report or NIN; BVN-linked phone/email; business address; directors' details.","Email/phone that don't match bank/NIN records; duplicate Tax IDs; sharing Rev360 password with agents."],
+["Upgrade: Business Name → LLC","Convert a registered Business Name into a Limited Liability Company as you grow — new RC number, limited liability, investor-ready.","https://icrp.cac.gov.ng/","Confirm BN is up to date (annual returns); reserve/confirm name for the company; incorporate LLC with same owners; update bank, Tax ID, contracts and licences to the new company; keep BN records for history.","BN certificate & status report; proprietor IDs; new directors/shareholders list; registered address; updated share capital.","Assuming the BN automatically becomes the company (it does not); forgetting to migrate bank accounts, SCUML and tax records."],
+["Annual Returns — Business Name (BN)","Yearly CAC filing confirming your Business Name is still active — keeps your status report clean for banks and contracts.","https://icrp.cac.gov.ng/","Log in to iCRP; select the BN; complete annual return for each outstanding year; pay filing fees/penalties; download acknowledgement.","BN registration number; proprietor details; business address confirmation; payment card/transfer.","Letting years pile up with penalties; inactive status discovered during a bank/grant check."],
+["Annual Returns — Company (RC)","Yearly CAC filing for limited companies: directors, shareholders, share capital and registered office confirmation.","https://icrp.cac.gov.ng/","Log in to iCRP; file return for each outstanding year; update any director/shareholder changes separately; pay fees/penalties; download acknowledgement for banks/auditors.","RC number; current directors/shareholders; registered office; financial statements where required by size.","Filing returns but not recording director/share changes; penalties and eventual strike-off risk for dormant companies."],
+["Annual Returns — NGO / Church / Mosque / Foundation","Yearly CAC filing for Incorporated Trustees confirming trustees, address and activities — essential for grants, donors and bank compliance.","https://icrp.cac.gov.ng/","Log in to iCRP; file return for each outstanding year; confirm trustees and registered address; attach financial/activity reports where required; pay and download acknowledgement.","IT registration number; trustees list; annual financial/activity summary; registered address confirmation.","Trustee changes never filed; donor due-diligence failing on inactive status; mixing personal and ministry accounts."]];
+var CATS=["All categories","NBA Official","Courts & Affidavit","CAC, SCUML & IP","Tax & Revenue","Federal Support","Research & Library","Rivers State"];
+/* name, cat, url, what, tasks, maximise, pitfalls */
+var PLATFORMS=[
+["NBA Official Website","NBA Official","https://www.nigerianbar.org.ng/","The Nigerian Bar Association's official home: announcements, leadership, branches, sections and member services.","Read circulars; confirm conference/AGM details; find branch and section contacts; verify official notices.","Bookmark it as your source of truth and share official circulars with clients to build authority; list your branch/section roles in your firm profile.","Fake NBA sites and social posts — only trust nigerianbar.org.ng and verify payment instructions there."],
+["NBA Membership, Bar Practising Fee, Stamp & Seal","NBA Official","https://www.nigerianbar.org.ng/","Member portal route for enrolment records, annual Bar Practising Fee (BPF) payment, and ordering/validating NBA stamp & seal for legal documents.","Pay BPF early each year; order stamp & seal; update your member record; confirm your name/status.","Paid-up status + valid stamp on every filing signals credibility to courts, banks and corporate clients; diarise renewal as a firm KPI.","Documents without stamp/seal can be rejected; paying BPF to personal accounts instead of official channels."],
+["NBA Legal Mail (@nigerianbar.ng)","NBA Official","https://www.nigerianbar.org.ng/","Official lawyer email identity (@nigerianbar.ng) issued to NBA members for professional correspondence.","Activate your Legal Mail; set signature with enrolment details; use it for court/NBA correspondence.","A @nigerianbar.ng address instantly distinguishes you from impersonators; put it on letterhead, cards and filings.","Letting the mailbox lapse or using only free email for sensitive client matters."],
+["Microsoft 365 for Lawyers","NBA Official","https://www.microsoft.com/microsoft-365","Productivity suite (Word, Excel, Outlook, OneDrive, Teams) commonly bundled/accessed through NBA member benefits and firm subscriptions.","Draft with tracked changes; store matters in OneDrive/SharePoint; run client meetings on Teams; manage calendar/deadlines in Outlook.","Template your precedents, share secure client folders, and run virtual consultations nationwide — a one-lawyer firm that looks like ten.","Storing the only copy of client files on one laptop; sharing links with 'anyone can edit' permissions."],
+["NBA-ICLE / Continuing Professional Development","NBA Official","https://www.nigerianbar.org.ng/","NBA Institute of Continuing Legal Education: CPD courses, webinars and points lawyers need to stay current and compliant.","Register for CPD; track points; download certificates; follow practice-area trainings.","Pick CPD in your money practice areas (CAC, tax, property) and turn each course into client content and a new service offer.","Leaving CPD to year-end; paying for courses from unverified links."],
+["NBA Find a Lawyer","NBA Official","https://www.nigerianbar.org.ng/","Public-facing directory to locate/verify enrolled legal practitioners.","Verify a lawyer's enrolment; keep your own listing details current; refer conflict matters to listed colleagues.","A complete, current listing is free client acquisition — ensure phone, city and practice areas are accurate.","Outdated contact details sending clients to competitors; impersonators not in the directory."],
+["NBA Sections, Fora & Branches","NBA Official","https://www.nigerianbar.org.ng/","Specialist sections (e.g. business law, litigation, young lawyers) and local branches where practice networks form.","Join relevant sections; attend branch meetings; volunteer for committees; follow section publications.","Referrals flow from sections/branches — become the known CAC/tax/property person in your branch.","Paying dues but never showing up; missing branch circulars on court practice directions."],
+["Supreme Court of Nigeria","Courts & Affidavit","https://supremecourt.gov.ng/","Apex court official site: judgments, cause lists, rules and e-services including e-Affidavit and EPTCMS links.","Check judgments and cause lists; read practice directions; access e-filing/affidavit services.","Cite fresh Supreme Court authority in opinions; brief clients on realistic appeal timelines from official lists.","Relying on blog summaries instead of the judgment itself."],
+["Supreme Court e-Affidavit","Courts & Affidavit","https://affidavit.supremecourt.gov.ng/","Electronic affidavit platform for deposing/validating affidavits through the Supreme Court system.","Create account; prepare affidavit content; pay and generate validated affidavit; verify authenticity.","Offer same-day affidavit support as an add-on to CAC, bank and visa matters; verify affidavits clients bring you.","Errors in deponent name/NIN; using touts' accounts instead of your own."],
+["EPTCMS — Election Petition / Court Case Management","Courts & Affidavit","https://supremecourt.gov.ng/","Electronic case-management route used for election petitions and superior-court processes (access via Supreme Court/court portals).","Track petition filings, processes and hearing notices; upload/download court documents where enabled.","Election and high-value litigation readiness is premium work — master the portal before the season starts.","Missing upload windows; large unscanned bundles rejected by the system."],
+["Federal High Court e-Filing Portal","Courts & Affidavit","https://portal.fhc.gov.ng/","Federal High Court online filing portal for processes in FHC divisions nationwide.","File originating processes; pay filing fees; track case status and hearing dates.","FHC matters (companies, tax, IP, admiralty) are high-value — e-filing lets a Rivers firm run cases across divisions.","Wrong division/jurisdiction; fee underpayment stalling assessment."],
+["National Industrial Court of Nigeria (NICN)","Courts & Affidavit","https://nicn.gov.ng/","Specialised court for employment/labour disputes: rules, judgments, cause lists and filing guidance.","Check NICN rules and judgments; prepare employment claims/defences; track sittings.","Employment retainers for companies are recurring revenue — NICN fluency wins HR-department trust.","Treating NICN like a regular High Court; ignoring its ADR/mediation push."],
+["Court of Appeal","Courts & Affidavit","https://www.courtofappeal.gov.ng/","Appellate court site: divisions, cause lists, judgments and filing information.","Track appeals; confirm record compilation; read appellate judgments.","Sell appeal-readiness reviews after every adverse judgment; diarise appeal windows automatically.","Missing the notice-of-appeal deadline while waiting for certified copies."],
+["National Judicial Council (NJC)","Courts & Affidavit","https://njc.gov.ng/","Body overseeing judicial appointments/discipline; publishes guidelines, vacancies and court information.","Follow judicial appointment notices; read NJC guidelines; verify court leadership changes.","Know your bench: appointment news helps you advise on forum, timing and settlement posture.","Petitioning through wrong channels; relying on rumour about judges."],
+["CAC Official Website","CAC, SCUML & IP","https://www.cac.gov.ng/","Corporate Affairs Commission home: services, fees, forms, notices and links to iCRP/public search.","Confirm current fees and requirements; read CAC notices; download forms/guidance.","Quote clients from official fees plus your professional fee — transparency closes deals.","Agents quoting 'CAC fees' far above official rates; outdated fee screenshots."],
+["CAC iCRP (Incorporation & Post-Incorporation)","CAC, SCUML & IP","https://icrp.cac.gov.ng/","The filing portal for name reservation, Business Name, company and Incorporated Trustees registration, annual returns and changes.","Reserve names; incorporate; file annual returns; update directors/trustees; download certificates/status reports.","This is the engine of a CAC practice — standardise intake forms per service and batch filings weekly.","Queries from mismatched NIN/name spelling; losing the account email/password."],
+["CAC Public Search","CAC, SCUML & IP","https://publicsearch.cac.gov.ng/","Free search of registered business names/companies to check availability and existing entities.","Check name availability; verify a counterparty exists; confirm RC/BN/IT numbers before contracts.","Run a search before every contract/partnership opinion — a 2-minute check clients happily pay for.","Assuming a similar name is available; search result ≠ approval."],
+["SCUML (EFCC)","CAC, SCUML & IP","https://www.efcc.gov.ng/","Special Control Unit Against Money Laundering: registration/certification for designated businesses and NGOs, required by banks.","Register the business/NGO; update directors/trustees; download certificate for bank compliance.","Bundle SCUML with every incorporation/NGO package — banks will ask, so sell the complete solution.","Directors changed at CAC but not SCUML; certificate name mismatch blocking accounts."],
+["NIPO / Trademarks Registry","CAC, SCUML & IP","https://www.iponigeria.com/","Nigerian Intellectual Property Office route for trademark (and related IP) search, filing and prosecution to acceptance/registration.","Search marks; file applications; respond to examiners; obtain Letter of Acceptance.","Brand-protection packages for SMEs/churches/media brands are high-margin, repeat work.","Wrong class selection; filing logos that will change next month."],
+["Nigeria Revenue Service (NRS)","Tax & Revenue","https://www.nrs.gov.ng/","Federal revenue authority (successor functions of FIRS): tax policy, registration, filing and payment guidance.","Confirm federal tax obligations; read circulars; access Tax ID/Rev360 services.","Tax-compliance retainers (monthly filing + annual clearance) smooth firm cashflow.","Confusing federal (NRS) and state (e.g. RIRS) taxes — clients need both mapped."],
+["NRS Tax ID Portal","Tax & Revenue","https://taxid.nrs.gov.ng/","Official portal to obtain/verify Tax Identification Number for individuals and businesses.","Apply for Tax ID; verify existing TIN; correct name/NIN mismatches.","No Tax ID, no corporate account/contract — include it in every incorporation bundle.","Duplicate TINs; details that don't match CAC/NIN records."],
+["Rev360","Tax & Revenue","https://www.nrs.gov.ng/","NRS digital tax administration platform for taxpayer profile approval, filing and payment (access via NRS).","Activate/approve taxpayer profile; file returns; pay assessments; download receipts/TCC evidence.","Manage clients' filings from one desk; calendar VAT/PAYE/CIT deadlines as a paid compliance service.","Sharing client passwords; filing without reconciling bank records."],
+["FIRS Legacy / Tax Guidance Archive","Tax & Revenue","https://www.firs.gov.ng/","Former Federal Inland Revenue Service site — legacy guidance, forms and notices still referenced in older matters.","Check historical circulars/forms; cross-verify transition to NRS systems.","Explain the FIRS→NRS transition clearly and clients see you as current, not confused.","Using retired forms/accounts; paying into obsolete channels."],
+["Bank of Industry (BOI)","Federal Support","https://www.boi.ng/","Development finance for SMEs/industry: loans, intervention funds and business support programmes.","Check open intervention funds; prepare bankable proposals; track applications.","Package clients (CAC + Tax ID + SCUML + proposal) for BOI windows — readiness is the product.","Applying before CAC/tax records are clean; using loan agents demanding upfront 'processing' cash."],
+["SMEDAN","Federal Support","https://smedan.gov.ng/","Small & Medium Enterprises Development Agency: registration, training, grants access and MSME support.","Register the MSME; join trainings; access grant/loan information.","SMEDAN registration + CAC + Tax ID makes clients grant-ready; run monthly 'grant-ready' clinics.","Missing application windows; registering with inconsistent business details."],
+["NEXIM Bank","Federal Support","https://neximbank.com.ng/","Nigerian Export-Import Bank: export finance, guarantees and trade support for exporters.","Explore export finance/guarantee products; prepare export documentation.","Advise agro/manufacturing clients on export readiness — legal + finance packaging wins mandates.","Exporting without NEPC registration and proper contracts."],
+["Nigerian Export Promotion Council (NEPC)","Federal Support","https://nepc.gov.ng/","Export promotion: exporter registration, market intelligence, trade fairs and incentives.","Register as exporter; find market data; join export programmes.","Add 'export-ready' (CAC, NEPC, trademark, contracts) as a premium bundle.","Shipping goods before buyer due diligence and payment security."],
+["Nigerian Investment Promotion Commission (NIPC)","Federal Support","https://www.nipc.gov.ng/","Investment promotion: pioneer status incentives, business registration guidance for investors, One Stop Investment Centre.","Check incentives/pioneer status; guide foreign investors; access OSIC services.","Foreign-investor setup (CAC + NIPC + immigration + tax) is top-tier advisory work.","Promising incentives before eligibility is confirmed."],
+["Nigeria Immigration Service","Federal Support","https://immigration.gov.ng/","Passports, visas, residence/work permits and expatriate services.","Apply/renew passports; process visas/permits; confirm expatriate quota requirements.","Corporate immigration retainers for companies with expatriate staff.","Overstay penalties; fake 'visa agents'."],
+["NIMC — National Identity (NIN)","Federal Support","https://nimc.gov.ng/","National Identity Management Commission: NIN enrolment, correction and identity verification services.","Enrol for NIN; correct name/DOB errors; verify identity for CAC/bank processes.","Fix NIN mismatches first — half of CAC/bank queries start here; charge for guided correction.","Name order/spelling differing across NIN, BVN and CAC."],
+["Remita","Federal Support","https://remita.net/","Government payments platform for federal/state fees, taxes and services (RRR invoices).","Generate/pay RRR invoices; download receipts; reconcile government payments.","Teach clients to pay only via RRR/official channels — protects them and your reputation.","Paying 'government fees' into personal accounts."],
+["POSSAP — Police Specialised Services","Federal Support","https://possap.gov.ng/","Police online services portal: police character certificates, tinted-glass and related permits/applications.","Apply for police character certificate; process permits; track applications.","Character certificates are needed for visas/jobs — a quick add-on service for travel clients.","Fake police-certificate agents; wrong biodata on application."],
+["FRSC — Federal Road Safety Corps","Federal Support","https://frsc.gov.ng/","Driver's licences, vehicle registration/number plates and road-safety services.","Renew driver's licence; verify vehicle documents; confirm plate registration.","Fleet-owning clients need licence/vehicle compliance audits — bundle with employment/transport advice.","Expired licences in commercial fleets; cloned plate documents."],
+["LawPavilion","Research & Library","https://lawpavilion.com/","Nigerian legal research platform: cases, laws, rules and AI-assisted research for practitioners.","Research authorities; check current law; build briefs/opinions with verified citations.","Faster, better-cited opinions = premium fees and courtroom confidence; share research wins in client updates.","Citing headnotes without reading the judgment; lapsed subscription mid-matter."],
+["JurisAid / Legal Research Tools","Research & Library","https://jurisaid.com/","Digital legal research and practice-support tools for Nigerian lawyers (cases, statutes, drafting aids).","Research issues; find precedents; support drafting and opinion writing.","Combine research tools with precedent banks to deliver opinions in days, not weeks.","AI/research output pasted without verification — always check the source."],
+["Laws of the Federation of Nigeria","Research & Library","https://www.justice.gov.ng/","Federal Ministry of Justice route to Laws of the Federation and federal legislation information.","Confirm current Acts/regulations; check amendments; access ministry services.","Advise from the current statute, not memory — note amendment dates in every opinion.","Relying on repealed sections (e.g. old Companies Act provisions)."],
+["NigeriaLII / PLAC Laws","Research & Library","https://nigerialii.org/","Free-access legal information: Nigerian legislation, judgments and law-reform resources.","Read Acts/judgments free; cross-check research; share public links with clients.","Send clients the actual law link with your advice — transparency builds referrals.","Free databases may lag amendments; verify commencement dates."],
+["RivCoMiS — Rivers Court Management","Rivers State","https://www.riversstate.gov.ng/","Rivers State court/case-management digital services route (access via Rivers State/Judiciary portals) for filing and case tracking.","Track Rivers cases; confirm filing requirements; monitor hearing information.","Local e-filing fluency wins Port Harcourt litigation clients who fear delay.","Assuming Lagos/federal e-filing rules apply unchanged in Rivers."],
+["RIRS / RIVTAMIS — Rivers Internal Revenue","Rivers State","https://riversbirs.gov.ng/","Rivers State Internal Revenue Service: state taxes (PAYE, withholding, levies), RIVTAMIS taxpayer services and tax clearance.","Register for state tax; file/pay PAYE & levies; obtain Rivers tax clearance.","Every Rivers employer needs PAYE compliance — monthly retainers for PH businesses/churches/schools.","Paying federal tax only and ignoring Rivers PAYE/levies until enforcement."],
+["NBA Port Harcourt Branch","Rivers State","https://nbaportharcourt.ng/","Official site of the NBA Port Harcourt Branch: notices, events, dues and member information.","Read branch circulars; confirm meeting/event details; update member contact details.","Visibility in your home branch = referrals; sponsor/attend branch programmes.","Missing branch practice directions for Rivers courts."],
+["NBA Isiokpo & Rivers Branches","Rivers State","https://www.nigerianbar.org.ng/","Other Rivers State NBA branches (including Isiokpo) reached via NBA branch listings — local meetings, courts and networks.","Find branch contacts/meeting schedules; connect with lawyers near Rivers courts outside PH.","Coverage across Rivers branches lets you accept matters statewide, not just Port Harcourt.","Assuming PH branch circulars cover every Rivers court."],
+["RSIPA — Rivers Investment Promotion","Rivers State","https://www.riversstate.gov.ng/","Rivers State investment promotion route: incentives, land/industrial opportunities and investor support via the state portal.","Explore investment incentives; guide clients setting up in Rivers; confirm agency requirements.","Package Rivers entry (CAC + RIRS + land + permits) for investors relocating to PH.","Committing to land/incentives before title and agency approvals are verified."],
+["Rivers State Official Portal","Rivers State","https://www.riversstate.gov.ng/","Rivers State Government portal: ministries, agencies, services, notices and payments.","Find ministry/agency services; confirm official notices; access state e-services.","Map every client permit to the right Rivers ministry first time — speed is your selling point.","Fake 'Rivers State' payment sites; verify domain before paying."],
+["Rivers Lands & Survey — C-of-O","Rivers State","https://www.riversstate.gov.ng/","Rivers Ministry of Lands & Survey services route: land records, survey, consent and Certificate of Occupancy processes via state channels.","Conduct land searches; process consent/C-of-O; verify survey/title documents.","Property perfection (search → deed → consent → C-of-O) is high-value Rivers work; price it as a package.","Buying land without ministry search; unregistered surveys; family-land disputes."],
+["Rivers State Judiciary","Rivers State","https://www.riversstate.gov.ng/","Rivers Judiciary information route: courts, cause lists, rules and announcements via state/judiciary channels.","Check cause lists and court announcements; confirm filing fees/rules.","Diarise Rivers cause lists weekly; clients pay for certainty on hearing dates.","Relying on informal cause-list screenshots that change."]];
+var BUNDLES=[
+["Startup Launch Bundle","CAC LLC/BN + Tax ID/Rev360 + SCUML + trademark search + founder agreement + bank-account pack.","Sell one fixed-fee launch package instead of hourly fragments; deliver in 7–14 days with a checklist."],
+["Church / Mosque / NGO Compliance Bundle","Incorporated Trustees + constitution + SCUML + Tax ID + annual returns calendar + trustee-change protocol.","Annual retainer for ministries/NGOs: returns, filings and donor due-diligence letters."],
+["Trader-to-Company Growth Bundle","BN annual returns clean-up → LLC upgrade → RIRS/NRS registration → contracts & invoices upgrade.","Target market associations and growing traders in Port Harcourt; stage payments by milestone."],
+["Brand Shield Bundle","Trademark search & filing to Letter of Acceptance + CAC name alignment + social/domain handles + cease-and-desist template.","For media brands, schools, churches and product businesses building valuable names."],
+["Property Perfection Bundle","Title search (Lands & Survey) + survey verification + deed of assignment + consent + C-of-O follow-through.","Fixed-fee stages with written updates; partner with licensed surveyors/valuers."],
+["Litigation-Ready Bundle","Case-file audit + e-Affidavit + court portal filing + cause-list tracking + ADR/mediation option letter.","Position as the firm that files correctly first time — FHC, NICN and Rivers courts."]];
+var ROUTINE=[
+["Weekly","Check court cause lists (Supreme/FHC/NICN/Rivers), CAC query inbox, client filing deadlines, BPF/stamp stock."],
+["Monthly","File/pay VAT & PAYE (NRS + RIRS), reconcile Remita receipts, update SCUML/Tax records for new clients, publish one client-education post."],
+["Quarterly","Review annual-returns calendar, trademark prosecution stages, CPD points (NBA-ICLE), Find-a-Lawyer/branch profile accuracy."],
+["Annually","Pay Bar Practising Fee, renew stamp & seal, file all CAC annual returns (BN/RC/IT), obtain tax clearances, audit precedents and client files."]];
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function copyText(t,msg){function done(){toast(msg||"Copied — paste it in your browser")}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(function(){fallback()})}else fallback();function fallback(){var ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done()}catch(e){toast(t)}document.body.removeChild(ta)}}
+var toastTimer;function toast(m){var el=document.getElementById("toast");el.textContent=m;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.classList.remove("show")},3200)}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(b)copyText(b.getAttribute("data-copy"),"Address copied — paste in your preferred browser")});
+document.getElementById("counselGrid").innerHTML=COUNSEL.map(function(c,i){return '<article class="card"><span class="tag">Counsel '+(i+1)+' of 14</span><h3>'+esc(c[0])+'</h3><p>'+esc(c[1])+'</p><details><summary>First questions &amp; deliverable</summary><p><strong>We will ask:</strong> '+esc(c[2])+'</p><p><strong>You walk away with:</strong> '+esc(c[3])+'</p><p><strong>Escalate immediately if:</strong> '+esc(c[4])+'</p></details><div class="btnrow"><button type="button" data-intake="'+esc(c[0])+'">Start intake with this desk</button></div></article>'}).join("");
+document.getElementById("serviceGrid").innerHTML=SERVICES.map(function(s,i){return '<article class="card"><span class="tag">Service '+(i+1)+' of 11</span><h3>'+esc(s[0])+'</h3><p>'+esc(s[1])+'</p><details><summary>Steps, checklist &amp; pitfalls</summary><p><strong>Steps:</strong> '+esc(s[3])+'</p><p><strong>Document checklist:</strong> '+esc(s[4])+'</p><p><strong>Pitfalls:</strong> '+esc(s[5])+'</p></details><div class="url">'+esc(s[2])+'</div><div class="btnrow"><button type="button" class="primary" data-copy="'+esc(s[2])+'">Copy address</button><a class="btn" href="'+esc(s[2])+'" target="_blank" rel="noopener">Open externally ↗</a></div><div class="btnrow"><button type="button" data-intake="'+esc(s[0])+'">Start intake for this service</button></div></article>'}).join("");
+var activeCat="All categories";
+var chipsEl=document.getElementById("catChips");
+chipsEl.innerHTML=CATS.map(function(c){return '<button type="button" class="chip" data-cat="'+esc(c)+'" aria-pressed="'+(c===activeCat)+'">'+esc(c)+'</button>'}).join("");
+function renderPlatforms(){var q=document.getElementById("platSearch").value.toLowerCase().trim();var list=PLATFORMS.filter(function(p){return (activeCat==="All categories"||p[1]===activeCat)&&(!q||(p[0]+" "+p[1]+" "+p[3]+" "+p[4]+" "+p[5]).toLowerCase().indexOf(q)>-1)});document.getElementById("platCount").textContent="Showing "+list.length+" of 45 platforms"+(activeCat!=="All categories"?" in "+activeCat:"")+(q?' matching "'+q+'"':"");document.getElementById("platEmpty").hidden=list.length>0;document.getElementById("platGrid").innerHTML=list.map(function(p){return '<article class="card"><span class="tag">'+esc(p[1])+'</span><h3>'+esc(p[0])+'</h3><p><strong>What it is:</strong> '+esc(p[3])+'</p><details><summary>Key tasks, maximise &amp; pitfalls</summary><p><strong>Key tasks:</strong> '+esc(p[4])+'</p><p><strong>Maximise for business &amp; grow your firm:</strong> '+esc(p[5])+'</p><p><strong>Pitfalls:</strong> '+esc(p[6])+'</p></details><div class="url">'+esc(p[2])+'</div><div class="btnrow"><button type="button" class="primary" data-copy="'+esc(p[2])+'">Copy address</button><a class="btn" href="'+esc(p[2])+'" target="_blank" rel="noopener">Open externally ↗</a></div></article>'}).join("")}
+chipsEl.addEventListener("click",function(e){var b=e.target.closest("[data-cat]");if(!b)return;activeCat=b.getAttribute("data-cat");chipsEl.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c.getAttribute("data-cat")===activeCat)});renderPlatforms()});
+document.getElementById("platSearch").addEventListener("input",renderPlatforms);
+renderPlatforms();
+document.getElementById("bundleGrid").innerHTML=BUNDLES.map(function(b){return '<article class="card"><span class="tag">Playbook bundle</span><h3>'+esc(b[0])+'</h3><p><strong>Includes:</strong> '+esc(b[1])+'</p><p><strong>How to sell it:</strong> '+esc(b[2])+'</p></article>'}).join("");
+document.getElementById("routineGrid").innerHTML=ROUTINE.map(function(r){return '<article class="card"><h3>'+esc(r[0])+'</h3><p>'+esc(r[1])+'</p></article>'}).join("");
+var sel=document.getElementById("serviceSelect");
+sel.innerHTML='<option>General enquiry</option>'+COUNSEL.map(function(c){return '<option>'+esc(c[0])+'</option>'}).join("")+SERVICES.map(function(s){return '<option>'+esc(s[0])+'</option>'}).join("");
+document.addEventListener("click",function(e){var b=e.target.closest("[data-intake]");if(!b)return;sel.value=b.getAttribute("data-intake");document.getElementById("intake").scrollIntoView({behavior:"smooth"});toast("Selected: "+b.getAttribute("data-intake"))});
+function brief(){var f=new FormData(document.getElementById("intakeForm"));function g(k){return (f.get(k)||"").toString().trim()||"—"}return "KINGSROCK LEGAL CONSULTS AI — INTAKE BRIEF\nName: "+g("name")+"\nPhone/WhatsApp: "+g("phone")+"\nEmail: "+g("email")+"\nState/City: "+g("location")+"\nService/Counsel desk: "+g("service")+"\nUrgency: "+g("urgency")+"\nMatter: "+g("matter")+"\nDocuments available: "+g("docs")+"\nSite: https://techypastor.github.io/kingsrock-legal-consults-ai/"}
+document.getElementById("copyBrief").addEventListener("click",function(){copyText(brief(),"Intake brief copied — send it to Kingsrock");document.getElementById("briefStatus").textContent="Brief copied. Paste it into WhatsApp/email to Kingsrock Legal Consults."});
+document.getElementById("downloadBrief").addEventListener("click",function(){var blob=new Blob([brief()],{type:"text/plain"});var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="kingsrock-intake-brief.txt";a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);document.getElementById("briefStatus").textContent="Brief downloaded as kingsrock-intake-brief.txt"});
+</script>
+</body>
+</html>
